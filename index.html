@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Talento Tech - Programa de formación en habilidades digitales">
+    <title>Talento Tech - Contacto</title>
+    
+    <!-- Fuente de Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Enlace al archivo de estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Contenedor principal de la página -->
+    <div class="container">
+        
+        <!-- Header/Navegación -->
+        <header class="header">
+            <div class="header-content">
+                <!-- Logo de Talento Tech -->
+                <div class="logo">
+                    <span class="logo-talento">TALENTO</span>
+                    <span class="logo-tech">TECH</span>
+                    <span class="logo-oriente">ORIENTE</span>
+                </div>
+                
+                <!-- Botón de inscripción -->
+                <a href="https://www.talentotechoriente.com/" class="btn-inscripcion" target="_blank">
+                    INSCRIPCIÓN
+                </a>
+            </div>
+        </header>
+
+        <!-- Sección Hero/Banner principal -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Bienvenido a Talento Tech</h1>
+                <p class="hero-subtitle">Tu puerta de entrada al futuro digital</p>
+                <a href="https://www.talentotechoriente.com/" class="btn-primary" target="_blank">
+                    Conoce más sobre nuestros bootcamps
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section class="contact-section" id="contacto">
+            <div class="section-container">
+                <!-- Título de la sección -->
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-description">
+                    ¿Tienes alguna pregunta? Escríbenos y te responderemos lo antes posible.
+                </p>
+                
+                <!-- Formulario de contacto -->
+                <form class="contact-form" id="contactForm">
+                    <!-- Campo: Nombre -->
+                    <div class="form-group">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input 
+                            type="text" 
+                            id="nombre" 
+                            name="nombre" 
+                            class="form-input" 
+                            placeholder="Ingresa tu nombre completo"
+                            required
+                        >
+                    </div>
+                    
+                    <!-- Campo: Correo electrónico -->
+                    <div class="form-group">
+                        <label for="correo" class="form-label">Correo Electrónico</label>
+                        <input 
+                            type="email" 
+                            id="correo" 
+                            name="correo" 
+                            class="form-input" 
+                            placeholder="tucorreo@ejemplo.com"
+                            required
+                        >
+                    </div>
+                    
+                    <!-- Campo: Mensaje -->
+                    <div class="form-group">
+                        <label for="mensaje" class="form-label">Mensaje</label>
+                        <textarea 
+                            id="mensaje" 
+                            name="mensaje" 
+                            class="form-textarea" 
+                            rows="5" 
+                            placeholder="Escribe tu mensaje aquí..."
+                            required
+                        ></textarea>
+                    </div>
+                    
+                    <!-- Botón de envío -->
+                    <button type="submit" class="btn-submit">
+                        Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <!-- Texto de copyright -->
+                <p class="copyright">© 2025 tech – Todos los derechos reservados.</p>
+                
+                <!-- Enlace a la página oficial -->
+                <a href="https://www.talentotechoriente.com/" class="footer-link" target="_blank">
+                    Visita nuestro sitio oficial
+                </a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Script del chatbot de Chatbase -->
+    <script>
+        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="5cYqdsjSDM3NebofA1XGQ";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+
+    <!-- Script principal de JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
